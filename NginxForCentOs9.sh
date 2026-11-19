@@ -5,8 +5,8 @@ set -Eeuo pipefail
 # Nginx + GeoIP2 install script for CentOS Stream 9 / RHEL9
 # =========================
 
-# 固定版本（你要求 1.30.6）
-NGINX_VER="${NGINX_VER:-1.30.6}"
+# 固定版本（1.30.7，包含 CVE-2026-123007 修補）
+NGINX_VER="${NGINX_VER:-1.30.7}"
 LIBMAXMINDDB_VER="${LIBMAXMINDDB_VER:-1.7.1}"
 
 # 路徑
